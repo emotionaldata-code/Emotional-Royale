@@ -1,0 +1,24 @@
+# Configurazioni e credenziali locali
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# Cache e strumenti
+__pycache__/
+.venv/
+.ruff_cache/
+.playwright-mcp/
+
+# Archivi e risultati temporanei
+*.zip
+*.apk
+/confronto.csv
+/clash-royale-evidence/
+
+# Esperimenti locali separati dalle analisi pubbliche
+/probe.py
+/verifica_*.py
+/crforge/
+/sfnet/
